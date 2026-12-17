@@ -17,6 +17,10 @@
           {
             "/": "/tournaments/open",
             "comment": "Open the available tournaments list in MainDraw."
+          },
+          {
+            "/": "/court/*",
+            "comment": "Open a shared court in MainDraw."
           }
         ]
       }
